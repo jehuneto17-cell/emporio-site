@@ -2,9 +2,9 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<title>Empório Coisas de Minas — O sabor de Minas, na palma da sua mão</title>
+<title>Selo da Serra Empório — O sabor de Minas, na palma da sua mão</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Antepastos, geleias, doces, cafés e vinhos artesanais de Minas Gerais — direto no seu app. Empório Coisas de Minas, Passos - MG.">
+<meta name="description" content="Antepastos, geleias, doces, cafés e vinhos artesanais de Minas Gerais — direto de Minas pra sua mesa. Selo da Serra Empório, Itaú de Minas - MG.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -27,8 +27,7 @@
   [data-navmenu] a:hover { color: #d8a360; }
   [data-header][data-solid="1"] [data-navmenu] a { color: #52170c; }
   [data-header][data-solid="1"] [data-navmenu] a:hover { color: #964904; }
-  [data-header] [data-logo] { transition: filter .3s ease; filter: drop-shadow(0 2px 8px rgba(61,17,8,.45)); }
-  [data-header][data-solid="1"] [data-logo] { filter: invert(1) sepia(1) saturate(6) hue-rotate(-22deg) brightness(.42); }
+  [data-header] [data-logo] { filter: drop-shadow(0 2px 8px rgba(61,17,8,.45)); }
   [data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.3,1); }
   [data-reveal].is-visible { opacity: 1 !important; transform: none !important; }
   .cta-play { position:relative; overflow:hidden; display:inline-flex; align-items:center; gap:12px; background:#d8a360; color:#52170c; padding:12px 26px 12px 22px; border-radius:16px; min-height:60px; box-shadow:0 8px 20px rgba(0,0,0,.22); transition:transform .25s ease,background .25s ease; }
@@ -66,6 +65,29 @@
   @media (max-width: 480px) {
     .cat-grid { margin: 0 -20px; padding: 0 20px 8px; }
   }
+
+  .plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px,100%), 1fr)); gap: 24px; margin-top: clamp(32px,4vw,48px); align-items: stretch; }
+  .plan { position: relative; background: #fff; border-radius: 24px; padding: 36px 30px; display: flex; flex-direction: column; gap: 14px; box-shadow: 0 8px 22px rgba(82,23,12,.08); border: 2px solid transparent; }
+  .plan.top { border-color: #d8a360; box-shadow: 0 18px 44px rgba(82,23,12,.16); }
+  .plan .tag { position: absolute; top: -14px; left: 30px; background: #d8a360; color: #52170c; font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 5px 14px; border-radius: 999px; }
+  .plan h3 { font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 800; font-size: 26px; color: #52170c; margin: 0; }
+  .plan .price { font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 800; font-size: 38px; color: #c98b45; line-height: 1; }
+  .plan .price small { font: 400 15px 'Work Sans',sans-serif; color: #7a5a4a; }
+  .plan ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; flex: 1; font-size: 16px; color: #6d5347; }
+  .plan li { padding-left: 28px; position: relative; }
+  .plan li::before { content: ""; position: absolute; left: 0; top: 7px; width: 14px; height: 8px; border-left: 3px solid #964904; border-bottom: 3px solid #964904; transform: rotate(-45deg); }
+  .plan li.gift { color: #52170c; font-weight: 600; }
+  .plan .plan-btn { margin-top: 10px; display: inline-flex; align-items: center; justify-content: center; min-height: 52px; border-radius: 999px; background: #52170c; color: #fcf9f5; font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 800; transition: background .25s ease, transform .25s ease; }
+  .plan .plan-btn:hover { background: #6b2612; color: #fcf9f5; transform: scale(1.02); }
+  .plan.top .plan-btn { background: #d8a360; color: #52170c; }
+  .plan.top .plan-btn:hover { background: #e8bb7f; color: #52170c; }
+  .sister-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .sister { margin: 0; position: relative; aspect-ratio: 3/4; border-radius: 22px; overflow: hidden; background: #f0e2d1; box-shadow: 0 24px 50px rgba(82,23,12,.16); }
+  .sister:nth-child(2) { margin-top: 40px; }
+  .sister img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .sister .ph { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; gap: 4px; padding: 16px; font-size: 14px; color: #7a5a4a; border: 2px dashed #d8c4ad; border-radius: 22px; }
+  .sister .ph b { font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 800; font-size: 18px; color: #52170c; }
+  .sister figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 16px 14px; color: #fcf9f5; font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 700; font-size: 18px; background: linear-gradient(transparent, rgba(61,17,8,.8)); }
 </style>
 </head>
 <body>
@@ -73,16 +95,17 @@
 
 <header data-header="" data-solid="0" id="site-header" style="position:fixed;top:0;left:0;right:0;z-index:60;transition:background .35s ease, box-shadow .35s ease, border-color .35s ease;padding:3px 0;background:rgba(61,17,8,.34);-webkit-backdrop-filter:blur(12px) saturate(120%);backdrop-filter:blur(12px) saturate(120%);border-bottom:1px solid rgba(252,249,245,.14);box-shadow:0 2px 18px rgba(61,17,8,.14)">
   <div style="max-width: 1240px; margin: 0 auto; padding: 0 clamp(18px,4vw,40px); display: flex; align-items: center; gap: 24px">
-    <a href="#topo" aria-label="Empório Coisas de Minas" style="display:flex;align-items:center;flex:0 0 auto">
-      <img data-logo="" src="images/logo.png" alt="Empório Coisas de Minas" style="height: 72px; width: 79px; display: block">
+    <a href="#topo" aria-label="Selo da Serra Empório" style="display:flex;align-items:center;flex:0 0 auto">
+      <img data-logo="" src="images/logo.png" alt="Selo da Serra Empório" style="height: 72px; width: 72px; display: block">
     </a>
     <nav data-navmenu="" style="flex:1;display:flex;justify-content:center;gap:clamp(16px,2.4vw,34px)">
       <a href="#produtos" style="font-size:14px;font-weight:500">Produtos</a>
       <a href="#historia" style="font-size:14px;font-weight:500">Nossa História</a>
+      <a href="#planos" style="font-size:14px;font-weight:500">Assinaturas</a>
       <a href="#como" style="font-size:14px;font-weight:500">Como Funciona</a>
       <a href="#contato" style="font-size:14px;font-weight:500">Contato</a>
     </nav>
-    <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" style="margin-left: auto; flex: 0 0 auto; background: #d8a360; color: #52170c; font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 800; font-size: 16px; padding: 11px 22px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; transition: transform .25s ease,background .25s ease" onmouseover="this.style.background='#e8bb7f';this.style.transform='scale(1.04)'" onmouseout="this.style.background='#d8a360';this.style.transform='none'">Baixar o App</a>
+    <a href="#planos" style="margin-left: auto; flex: 0 0 auto; background: #d8a360; color: #52170c; font-family: 'Plus Jakarta Sans',sans-serif; font-weight: 800; font-size: 16px; padding: 11px 22px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; transition: transform .25s ease,background .25s ease" onmouseover="this.style.background='#e8bb7f';this.style.transform='scale(1.04)'" onmouseout="this.style.background='#d8a360';this.style.transform='none'">Assinar</a>
   </div>
 </header>
 
@@ -106,12 +129,9 @@
         <span style="display:block;overflow:hidden"><span data-reveal="" style="display:block;transition-delay:200ms">na palma da</span></span>
         <span style="display:block;overflow:hidden"><span data-reveal="" style="display:block;transition-delay:320ms">sua mão</span></span>
       </h1>
-      <p data-reveal="" style="transition-delay:420ms;font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:#f0dcc9;margin:20px 0 0;max-width:44ch;text-shadow:0 1px 2px rgba(0,0,0,.5)">Antepastos, geleias, doces, cafés e vinhos artesanais — direto no seu app.</p>
+      <p data-reveal="" style="transition-delay:420ms;font-size:clamp(17px,1.4vw,20px);line-height:1.6;color:#f0dcc9;margin:20px 0 0;max-width:44ch;text-shadow:0 1px 2px rgba(0,0,0,.5)">Antepastos, geleias, doces, cafés e vinhos artesanais — direto de Minas pra sua mesa.</p>
       <div data-reveal="" style="transition-delay:520ms;display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:30px">
-        <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" aria-label="Disponível no Google Play" class="cta-play">
-          <svg width="27" height="30" viewBox="0 0 512 566" aria-hidden="true"><path fill="#52170c" d="M20 8C10 18 4 33 4 53v460c0 20 6 35 16 45l2 2 258-258v-6L22 38z"></path><path fill="#7a3418" d="M366 397 280 311v-6l86-86 2 1 102 58c29 17 29 44 0 61z"></path><path fill="#6b2612" d="m368 396-88-88L20 568c10 10 25 11 43 1z"></path><path fill="#3d1108" d="M368 220 63 47C45 37 30 38 20 48l260 260z"></path></svg>
-          <span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7a3418">Disponível no</span><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em;white-space:nowrap">Google Play</span></span>
-        </a>
+        <a href="#planos" class="cta-play" style="padding:0 34px;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:20px">Ver assinaturas</a>
         <a href="#produtos" class="ver-produtos" style="display:inline-flex;align-items:center;min-height:60px;padding:0 28px;border-radius:999px;border:2px solid rgba(252,249,245,.6);background:rgba(252,249,245,.08);backdrop-filter:blur(6px);color:#fcf9f5;font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:16px;transition:background .25s ease,color .25s ease,transform .25s ease">Ver produtos</a>
       </div>
       <p data-reveal="" style="transition-delay:620ms;font-size:14px;color:#e8d3c0;margin:24px 0 0;text-shadow:0 1px 2px rgba(0,0,0,.5)">⭐ +500 clientes felizes • +120 produtos</p>
@@ -126,43 +146,43 @@
       <p style="font-size:14px;color:#7a5a4a;margin:0">Sete famílias de sabor, uma só origem.</p>
     </div>
     <div class="cat-grid">
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-antepastos.png" alt="Antepastos e Patês" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;line-height:1.25;color:#52170c">Antepastos e Patês</span>
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-doces.png" alt="Doces em Geral" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;line-height:1.25;color:#52170c">Doces em Geral</span>
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-pimenta.png" alt="Geleia de Pimenta" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;line-height:1.25;color:#52170c">Geleia de Pimenta</span>
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-pimentas-molhos.png" alt="Pimentas e Molhos" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;line-height:1.25;color:#52170c">Pimentas e Molhos</span>
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-torradas.png" alt="Torradas e Pães" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;line-height:1.25;color:#52170c">Torradas e Pães</span>
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-vinhos.png" alt="Vinhos" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;line-height:1.25;color:#52170c">Vinhos</span>
       </a>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
+      <a href="#planos" data-reveal="" class="cat-link cat-item" style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:8px 4px 14px;border-radius:20px;transition:transform .6s cubic-bezier(.2,.7,.3,1),color .3s">
         <span style="width:100%;aspect-ratio:1;border-radius:999px;overflow:hidden;background:#f0e2d1;box-shadow:0 10px 24px rgba(82,23,12,.12);display:block">
           <img src="images/cat-cafes.png" alt="Cafés Artesanais" style="width:100%;height:100%;object-fit:cover;display:block">
         </span>
@@ -216,8 +236,33 @@
       </div>
       <div data-reveal="" style="border-top:2px solid rgba(150,73,4,.28);padding-top:18px">
         <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:14px;color:#964904;letter-spacing:.04em">2025</span>
-        <p style="font-size:16px;line-height:1.55;color:#5c4438;margin:10px 0 0">O app no ar: Minas inteira a um toque.</p>
+        <p style="font-size:16px;line-height:1.55;color:#5c4438;margin:10px 0 0">Assinaturas mensais de tábuas na sua mesa.</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== NOVA SEÇÃO: AS IRMÃS (EDITAR texto; fotos: images/leticia.jpg e images/irma.jpg, retrato 3:4; nome da irmã) ===== -->
+<section id="irmas" class="section-pad" style="background:#fcf9f5;padding:100px 40px">
+  <div style="max-width:1140px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:clamp(32px,5vw,72px)">
+    <div data-reveal="" class="sister-photos" style="flex:1 1 380px">
+      <figure class="sister">
+        <div class="ph"><b>Foto da Letícia</b>images/leticia.jpg</div>
+        <img src="images/leticia.jpg" alt="Letícia, dona do Selo da Serra" onerror="this.remove()">
+        <figcaption>Letícia</figcaption>
+      </figure>
+      <figure class="sister">
+        <div class="ph"><b>Foto da irmã</b>images/irma.jpg</div>
+        <img src="images/irma.jpg" alt="Irmã da Letícia, sócia do Selo da Serra" onerror="this.remove()">
+        <figcaption>Nome da irmã</figcaption>
+      </figure>
+    </div>
+    <div data-reveal="" style="flex:1 1 340px">
+      <span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#964904;font-weight:600">Quem faz</span>
+      <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.06;letter-spacing:-.032em;color:#52170c;margin:12px 0 20px">Duas irmãs, uma mesa farta</h2>
+      <p style="font-size:16px;line-height:1.68;color:#6d5347;margin:0 0 14px">O Selo da Serra nasceu em Itaú de Minas, da vontade de duas irmãs de levar a mesa mineira para dentro da casa das pessoas.</p>
+      <p style="font-size:16px;line-height:1.68;color:#6d5347;margin:0 0 22px">Cada tábua é montada à mão, com ingredientes escolhidos um a um, do jeito que a gente serviria na nossa própria casa.</p>
+      <p style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#964904;margin:0">Seja bem-vindo à nossa mesa.</p>
     </div>
   </div>
 </section>
@@ -228,9 +273,9 @@
       <div>
         <span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#964904;font-weight:600">Mais pedidos</span>
         <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.06;letter-spacing:-.032em;color:#52170c;margin:12px 0 0">Os queridinhos da casa</h2>
-        <p style="font-size:16px;line-height:1.6;color:#7a5a4a;margin:12px 0 0;max-width:44ch">Uma amostra do que espera por você no app.</p>
+        <p style="font-size:16px;line-height:1.6;color:#7a5a4a;margin:12px 0 0;max-width:44ch">Uma amostra do que espera por você.</p>
       </div>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;color:#964904;display:inline-flex;align-items:center;gap:8px;min-height:44px">Ver os +80 produtos no app →</a>
+      <a href="#planos" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;color:#964904;display:inline-flex;align-items:center;gap:8px;min-height:44px">Ver as assinaturas →</a>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px;max-width:1120px">
 
@@ -248,7 +293,7 @@
           <span style="font-size:14px;color:#a8836b">250g</span>
           <div style="margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#c98b45">R$ 32,90</span>
-            <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver no app
+            <a href="#planos" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver assinaturas
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
           </div>
@@ -269,7 +314,7 @@
           <span style="font-size:14px;color:#a8836b">430g</span>
           <div style="margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#c98b45">R$ 28,00</span>
-            <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver no app
+            <a href="#planos" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver assinaturas
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
           </div>
@@ -289,7 +334,7 @@
           <span style="font-size:14px;color:#a8836b">250g</span>
           <div style="margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#c98b45">R$ 45,00</span>
-            <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver no app
+            <a href="#planos" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver assinaturas
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
           </div>
@@ -310,7 +355,7 @@
           <span style="font-size:14px;color:#a8836b">300g</span>
           <div style="margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#c98b45">R$ 34,50</span>
-            <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver no app
+            <a href="#planos" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver assinaturas
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
           </div>
@@ -330,7 +375,7 @@
           <span style="font-size:14px;color:#a8836b">750ml</span>
           <div style="margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#c98b45">R$ 89,00</span>
-            <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver no app
+            <a href="#planos" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver assinaturas
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
           </div>
@@ -351,7 +396,7 @@
           <span style="font-size:14px;color:#a8836b">180g</span>
           <div style="margin-top:auto;padding-top:18px;display:flex;align-items:center;justify-content:space-between;gap:12px">
             <span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;color:#c98b45">R$ 19,90</span>
-            <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver no app
+            <a href="#planos" class="prod-link" style="margin-left:auto;font-size:14px;font-weight:600;color:#964904;min-height:44px;display:inline-flex;align-items:center;gap:6px;padding:0 2px">Ver assinaturas
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
             </a>
           </div>
@@ -362,27 +407,71 @@
   </div>
 </section>
 
+<!-- ===== NOVA SEÇÃO: ASSINATURAS (EDITAR nomes, preços, quantidades e presentes; valores são exemplos) ===== -->
+<section id="planos" class="section-pad" style="background:#f6ede2;padding:100px 40px">
+  <div style="max-width:1180px;margin:0 auto">
+    <div data-reveal="" style="max-width:640px">
+      <span style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#964904;font-weight:600">Assinaturas</span>
+      <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.06;letter-spacing:-.032em;color:#52170c;margin:12px 0 0">Tábuas de petiscos prontas, todo mês na sua mesa</h2>
+      <p style="font-size:16px;line-height:1.6;color:#7a5a4a;margin:14px 0 0">Escolha seu plano mensal e ganhe um presente. Quanto maior o plano, melhor o presente.</p>
+    </div>
+    <div class="plan-grid">
+        <article data-reveal="" class="plan">
+          <h3>Prova</h3>
+          <div class="price">R$ ––,–– <small>/ mês</small></div>
+          <ul>
+            <li>1 tábua de petiscos por mês</li>
+            <li>Serve 2 pessoas</li>
+            <li class="gift">Presente: a definir</li>
+          </ul>
+          <a href="#contato" class="plan-btn">Quero esse</a>
+        </article>
+        <article data-reveal="" class="plan top">
+          <span class="tag">Mais escolhido</span>
+          <h3>Mesa</h3>
+          <div class="price">R$ ––,–– <small>/ mês</small></div>
+          <ul>
+            <li>2 tábuas de petiscos por mês</li>
+            <li>Serve 4 pessoas cada</li>
+            <li class="gift">Presente: a definir</li>
+          </ul>
+          <a href="#contato" class="plan-btn">Quero esse</a>
+        </article>
+        <article data-reveal="" class="plan">
+          <h3>Festa</h3>
+          <div class="price">R$ ––,–– <small>/ mês</small></div>
+          <ul>
+            <li>4 tábuas de petiscos por mês</li>
+            <li>Serve 6 pessoas cada</li>
+            <li class="gift">Presente: a definir</li>
+          </ul>
+          <a href="#contato" class="plan-btn">Quero esse</a>
+        </article>
+    </div>
+  </div>
+</section>
+
 <section id="como" class="section-pad" style="background:#f6ede2;padding:100px 40px">
   <div style="max-width:1080px;margin:0 auto">
     <h2 data-reveal="" style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(30px,4vw,48px);line-height:1.06;letter-spacing:-.032em;color:#52170c;margin:0 0 clamp(36px,5vw,56px);max-width:16ch">Três toques até a sua mesa</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(20px,3vw,36px)">
       <div data-reveal="">
         <span style="width:56px;height:56px;border-radius:999px;background:#d8a360;color:#52170c;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;display:grid;place-items:center;margin-bottom:18px">1</span>
-        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#52170c;margin:0 0 8px">Baixe o app</h3>
-        <p style="font-size:16px;line-height:1.6;color:#6d5347;margin:0">Gratuito na Play Store. Cadastro em menos de um minuto.</p>
+        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#52170c;margin:0 0 8px">Escolha seu plano</h3>
+        <p style="font-size:16px;line-height:1.6;color:#6d5347;margin:0">Veja as três assinaturas mensais e escolha a ideal pra sua mesa.</p>
       </div>
       <div data-reveal="">
         <span style="width:56px;height:56px;border-radius:999px;background:#d8a360;color:#52170c;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;display:grid;place-items:center;margin-bottom:18px">2</span>
-        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#52170c;margin:0 0 8px">Escolha entrega ou retirada</h3>
-        <p style="font-size:16px;line-height:1.6;color:#6d5347;margin:0">Monte sua cesta e decida como quer receber.</p>
+        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#52170c;margin:0 0 8px">Fale com a gente</h3>
+        <p style="font-size:16px;line-height:1.6;color:#6d5347;margin:0">Chame no WhatsApp para combinar pagamento e entrega.</p>
       </div>
       <div data-reveal="">
         <span style="width:56px;height:56px;border-radius:999px;background:#d8a360;color:#52170c;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;display:grid;place-items:center;margin-bottom:18px">3</span>
-        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#52170c;margin:0 0 8px">Receba ou retire com código</h3>
-        <p style="font-size:16px;line-height:1.6;color:#6d5347;margin:0">Chega na sua porta ou espera por você na loja.</p>
+        <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;line-height:1.2;color:#52170c;margin:0 0 8px">Receba a tábua e o presente</h3>
+        <p style="font-size:16px;line-height:1.6;color:#6d5347;margin:0">A tábua chega pronta pra servir, com o presente do seu plano.</p>
       </div>
     </div>
-    <p data-reveal="" style="font-size:14px;color:#7a5a4a;margin:clamp(32px,4vw,44px) 0 0">PIX e cartão aceitos • frete calculado no app • retirada com código na loja</p>
+    <p data-reveal="" style="font-size:14px;color:#7a5a4a;margin:clamp(32px,4vw,44px) 0 0">Pagamento e entrega combinados pelo WhatsApp</p>
   </div>
 </section>
 
@@ -393,7 +482,7 @@
       <div data-reveal="" style="display:flex;gap:clamp(28px,4vw,52px);flex:0 1 auto">
         <div>
           <span data-count="120" data-count-prefix="+" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(34px,4vw,46px);color:#964904;line-height:1">+0</span>
-          <span style="font-size:14px;color:#7a5a4a">produtos no app</span>
+          <span style="font-size:14px;color:#7a5a4a">produtos</span>
         </div>
         <div>
           <span data-count="500" data-count-prefix="+" style="display:block;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(34px,4vw,46px);color:#964904;line-height:1">+0</span>
@@ -409,7 +498,7 @@
       </figure>
       <figure data-reveal="" style="margin:0;background:#fff;border-radius:20px;padding:28px 26px;box-shadow:0 8px 22px rgba(82,23,12,.08);display:flex;flex-direction:column;gap:16px">
         <span style="color:#d8a360;font-size:14px;letter-spacing:.18em">★★★★★</span>
-        <blockquote style="margin:0;font-size:16px;line-height:1.6;color:#4a352b;text-wrap:pretty">Comprei na viagem, voltei pra São Paulo e continuei pedindo pelo app. Chega rápido e sempre bem embalado.</blockquote>
+        <blockquote style="margin:0;font-size:16px;line-height:1.6;color:#4a352b;text-wrap:pretty">Comprei na viagem, voltei pra São Paulo e continuei pedindo pelo WhatsApp. Chega rápido e sempre bem embalado.</blockquote>
         <figcaption style="margin-top:auto;font-size:14px;color:#7a5a4a"><strong style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;color:#52170c">Marcos A.</strong> · São Paulo</figcaption>
       </figure>
       <figure data-reveal="" style="margin:0;background:#fff;border-radius:20px;padding:28px 26px;box-shadow:0 8px 22px rgba(82,23,12,.08);display:flex;flex-direction:column;gap:16px">
@@ -429,22 +518,22 @@
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:40px;align-items:stretch">
       <div data-reveal="" style="flex:1 1 460px;min-width:280px">
-        <iframe title="Mapa — Empório Coisas de Minas, Rua dos Piantinos 657, Passos MG" src="https://www.google.com/maps?q=Rua%20dos%20Piantinos%2C%20657%2C%20Passos%20-%20MG&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:450px;min-height:350px;border:0;display:block;border-radius:16px;box-shadow:0 12px 30px rgba(82,23,12,.12)"></iframe>
+        <iframe title="Mapa — Selo da Serra Empório, R. Juventino Dias 613, Itaú de Minas MG" src="https://www.google.com/maps?q=R.%20Juventino%20Dias%2C%20613%2C%20Centro%2C%20Ita%C3%BA%20de%20Minas%20-%20MG%2C%2037975-000&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width:100%;height:450px;min-height:350px;border:0;display:block;border-radius:16px;box-shadow:0 12px 30px rgba(82,23,12,.12)"></iframe>
       </div>
       <div data-reveal="" class="contact-card" style="flex:1 1 320px;min-width:280px;background:#f6ede2;border-radius:16px;padding:40px;display:flex;flex-direction:column;gap:26px">
         <div style="display:flex;gap:14px;align-items:flex-start">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d8a360" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
           <div style="flex:1 1 auto;min-width:0">
             <p style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#52170c;margin:0 0 6px">Endereço</p>
-            <p style="font-size:16px;line-height:1.65;color:#6d5347;margin:0">Rua dos Piantinos, 657<br>Bairro Muarama<br>Passos&nbsp;·&nbsp;MG</p>
+            <p style="font-size:16px;line-height:1.65;color:#6d5347;margin:0">R. Juventino Dias, 613<br>Centro<br>Itaú de Minas&nbsp;·&nbsp;MG · 37975-000</p>
           </div>
         </div>
         <div style="display:flex;gap:14px;align-items:flex-start">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#d8a360" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:3px" aria-hidden="true"><path d="M21 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 1.1 4.2 2 2 0 0 1 3.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L7.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"></path></svg>
           <div style="flex:1 1 auto;min-width:0">
             <p style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#52170c;margin:0 0 6px">WhatsApp</p>
-            <p style="font-size:16px;line-height:1.65;color:#6d5347;margin:0 0 12px">(35) 99898-7421</p>
-            <a href="https://wa.me/5535998987421?text=Ol%C3%A1!%20%F0%9F%91%8B%20Vim%20pelo%20site%20da%20Emp%C3%B3rio%20Coisas%20de%20Minas.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" class="whats-cta" style="display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#d8a360;color:#3d1108;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:14px;padding:13px 22px;border-radius:999px;min-height:48px;white-space:nowrap;transition:background .25s ease,transform .25s ease">Falar no WhatsApp</a>
+            <p style="font-size:16px;line-height:1.65;color:#6d5347;margin:0 0 12px">(35) 9895-9086</p>
+            <a href="https://wa.me/553598959086?text=Ol%C3%A1!%20%F0%9F%91%8B%20Vim%20pelo%20site%20do%20Selo%20da%20Serra.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" class="whats-cta" style="display:inline-flex;align-items:center;justify-content:center;gap:9px;background:#d8a360;color:#3d1108;font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:14px;padding:13px 22px;border-radius:999px;min-height:48px;white-space:nowrap;transition:background .25s ease,transform .25s ease">Falar no WhatsApp</a>
           </div>
         </div>
         <div style="display:flex;gap:14px;align-items:flex-start">
@@ -466,55 +555,39 @@
   </div>
 </section>
 
-<section class="section-pad" style="background:#52170c;color:#fcf9f5;padding:100px 40px">
-  <div style="max-width:1040px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:clamp(32px,5vw,72px);text-align:center">
-    <div data-reveal="" style="flex:1 1 380px;text-align:left">
-      <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,54px);line-height:1.05;letter-spacing:-.034em;margin:0 0 16px;text-wrap:balance">Baixe o app e receba Minas em casa</h2>
-      <p style="font-size:16px;line-height:1.6;color:#e0c4ae;margin:0 0 30px;max-width:44ch">Catálogo completo, entrega na sua porta ou retirada na loja. Leva um minuto.</p>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" aria-label="Disponível no Google Play" class="cta-play" style="padding:14px 30px 14px 24px;border-radius:18px;min-height:64px;box-shadow:0 16px 34px rgba(0,0,0,.28)">
-        <svg width="30" height="33" viewBox="0 0 512 566" aria-hidden="true"><path fill="#52170c" d="M20 8C10 18 4 33 4 53v460c0 20 6 35 16 45l2 2 258-258v-6L22 38z"></path><path fill="#7a3418" d="M366 397 280 311v-6l86-86 2 1 102 58c29 17 29 44 0 61z"></path><path fill="#6b2612" d="m368 396-88-88L20 568c10 10 25 11 43 1z"></path><path fill="#3d1108" d="M368 220 63 47C45 37 30 38 20 48l260 260z"></path></svg>
-        <span style="display:flex;flex-direction:column;line-height:1.1;text-align:left"><span style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#7a3418">Disponível no</span><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.01em;white-space:nowrap">Google Play</span></span>
-      </a>
-    </div>
-    <div data-reveal="" style="transition-delay:140ms;flex:0 0 auto;display:flex;flex-direction:column;align-items:center;gap:12px">
-      <span style="background:#fcf9f5;padding:14px;border-radius:20px;display:block"><img src="https://api.qrserver.com/v1/create-qr-code/?size=320x320&margin=0&color=52170c&bgcolor=fcf9f5&data=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.emporiocoisasdeminas" alt="QR code para baixar o app na Google Play" width="160" height="160" style="display:block;width:160px;height:160px"></span>
-      <span style="font-size:14px;color:#e0c4ae;max-width:18ch;line-height:1.4">Aponte a câmera e baixe no celular</span>
-    </div>
+<section class="section-pad" style="background:#52170c;color:#fcf9f5;padding:100px 40px;text-align:center">
+  <div data-reveal="" style="max-width:720px;margin:0 auto">
+    <h2 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:clamp(32px,4.6vw,54px);line-height:1.05;letter-spacing:-.034em;margin:0 0 16px;text-wrap:balance">Vamos montar a sua tábua?</h2>
+    <p style="font-size:16px;line-height:1.6;color:#e0c4ae;margin:0 auto 30px;max-width:44ch">Escolha seu plano e chame a gente no WhatsApp. Leva um minuto.</p>
+    <a href="#planos" class="cta-play" style="padding:14px 34px;border-radius:18px;min-height:64px;box-shadow:0 16px 34px rgba(0,0,0,.28);font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:20px">Ver assinaturas</a>
   </div>
 </section>
 
 <footer id="contato" class="section-pad" style="background:#3d1108;color:#e0c4ae;padding:60px 40px 28px">
   <div style="max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));align-items:start;gap:clamp(28px,4vw,56px)">
     <div style="display:flex;flex-direction:column;gap:14px;align-items:flex-start">
-      <img src="images/logo.png" alt="Empório Coisas de Minas" style="height: 118px; width: auto; display: block">
+      <img src="images/logo.png" alt="Selo da Serra Empório" style="height: 118px; width: auto; display: block">
       <p style="font-size:14px;line-height:1.6;margin:0;max-width:230px">Feito em Minas, feito com carinho.</p>
     </div>
     <div>
       <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#fcf9f5;margin:0 0 14px">Fale com a gente</h3>
       <div style="display:flex;flex-direction:column;gap:8px;font-size:14px;align-items:flex-start">
-        <a href="https://wa.me/5535998987421?text=Ol%C3%A1!%20%F0%9F%91%8B%20Vim%20pelo%20site%20da%20Emp%C3%B3rio%20Coisas%20de%20Minas.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" class="foot-link" style="color:#e0c4ae;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap">WhatsApp (35) 99898-7421</a>
+        <a href="https://wa.me/553598959086?text=Ol%C3%A1!%20%F0%9F%91%8B%20Vim%20pelo%20site%20do%20Selo%20da%20Serra.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" class="foot-link" style="color:#e0c4ae;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap">WhatsApp (35) 9895-9086</a>
         <a href="https://www.instagram.com/emporiocoisasdeminaspassos?igsh=MWVyMDhyN3htNTg2ZA==" target="_blank" rel="noopener" class="foot-link" style="color:#e0c4ae;min-height:44px;display:inline-flex;align-items:center;line-height:1.4;word-break:break-word">@emporiocoisasdeminaspassos</a>
       </div>
     </div>
     <div>
       <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#fcf9f5;margin:0 0 14px">Loja</h3>
-      <p style="font-size:14px;line-height:1.75;margin:0;max-width:220px">Rua dos Piantinos, 657 — Bairro Muarama<br>Passos&nbsp;·&nbsp;MG</p>
+      <p style="font-size:14px;line-height:1.75;margin:0;max-width:220px">R. Juventino Dias, 613 — Centro<br>Itaú de Minas&nbsp;·&nbsp;MG</p>
       <p style="font-size:14px;line-height:1.75;margin:12px 0 0;color:#c9a58c">Seg a Sáb, 9h às 18h</p>
-    </div>
-    <div>
-      <h3 style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:#fcf9f5;margin:0 0 14px">Baixe já</h3>
-      <a href="https://play.google.com/store/apps/details?id=com.emporiocoisasdeminas" target="_blank" rel="noopener" aria-label="Disponível no Google Play" class="dl-btn" style="display:inline-flex;align-items:center;gap:11px;background:#52170c;color:#fcf9f5;padding:10px 20px 10px 16px;border-radius:14px;min-height:52px;transition:background .25s ease">
-        <svg width="22" height="24" viewBox="0 0 512 566" aria-hidden="true"><path fill="#d8a360" d="M20 8C10 18 4 33 4 53v460c0 20 6 35 16 45l2 2 258-258v-6L22 38z"></path><path fill="#e8bb7f" d="M366 397 280 311v-6l86-86 2 1 102 58c29 17 29 44 0 61z"></path><path fill="#c98b45" d="m368 396-88-88L20 568c10 10 25 11 43 1z"></path><path fill="#a86a2d" d="M368 220 63 47C45 37 30 38 20 48l260 260z"></path></svg>
-        <span style="display:flex;flex-direction:column;line-height:1.1"><span style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#e8c79a">Disponível no</span><span style="font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:16px;white-space:nowrap">Google Play</span></span>
-      </a>
     </div>
   </div>
   <div style="max-width:1180px;margin:clamp(36px,4.5vw,52px) auto 0;padding-top:20px;border-top:1px solid rgba(224,196,174,.18)">
-    <p style="font-size:14px;color:#a8836b;margin:0;text-align:center">© 2026 Empório Coisas de Minas · feito por <a href="https://www.instagram.com/jehu_dev_e.commerce?igsh=MXg3aXhxamlxenM4bA==" target="_blank" rel="noopener" class="credit-link" style="color:#c9a58c;text-decoration:none;border-bottom:1px solid rgba(216,163,96,.4)">@jehu_dev_e.commerce</a></p>
+    <p style="font-size:14px;color:#a8836b;margin:0;text-align:center">© 2026 Selo da Serra Empório · feito por <a href="https://www.instagram.com/jehu_dev_e.commerce?igsh=MXg3aXhxamlxenM4bA==" target="_blank" rel="noopener" class="credit-link" style="color:#c9a58c;text-decoration:none;border-bottom:1px solid rgba(216,163,96,.4)">@jehu_dev_e.commerce</a></p>
   </div>
 </footer>
 
-<a href="https://wa.me/5535998987421?text=Ol%C3%A1!%20%F0%9F%91%8B%20Vim%20pelo%20site%20da%20Emp%C3%B3rio%20Coisas%20de%20Minas.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fab" style="position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:999px;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.26);transition:transform .25s ease">
+<a href="https://wa.me/553598959086?text=Ol%C3%A1!%20%F0%9F%91%8B%20Vim%20pelo%20site%20do%20Selo%20da%20Serra.%20Gostaria%20de%20saber%20mais%20sobre%20os%20produtos." target="_blank" rel="noopener" aria-label="Falar no WhatsApp" class="fab" style="position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:999px;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.26);transition:transform .25s ease">
   <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.04 2A9.9 9.9 0 0 0 2.1 11.9a9.8 9.8 0 0 0 1.35 4.96L2 22l5.28-1.38a9.9 9.9 0 0 0 4.76 1.21h.01A9.9 9.9 0 0 0 22 11.93 9.9 9.9 0 0 0 12.04 2Zm5.8 14.05c-.24.68-1.42 1.32-1.95 1.36-.5.05-.98.23-3.3-.69-2.78-1.1-4.55-3.94-4.69-4.12-.13-.18-1.12-1.49-1.12-2.84 0-1.35.71-2.02.96-2.29.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.57.8 1.97.87 2.11.07.14.11.3.02.48-.09.18-.13.29-.27.45l-.4.47c-.13.13-.27.28-.12.55.15.27.66 1.09 1.42 1.77.98.87 1.8 1.14 2.07 1.27.27.14.42.11.58-.07.16-.18.67-.78.85-1.05.18-.27.36-.22.6-.13.25.09 1.56.74 1.83.87.27.14.45.2.52.32.06.11.06.66-.18 1.34Z"></path></svg>
 </a>
 
